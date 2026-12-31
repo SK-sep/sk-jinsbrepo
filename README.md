@@ -10,12 +10,12 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 
 | Tweak | Versi | Aplikasi | Versi aplikasi | iOS / iPadOS | Perangkat |
 |---|---|---|---|---|---|
-| **WeA Lite By eskaseptian** | 1.8 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
-| **Spotipi** | 1.7 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **WeA Lite By eskaseptian** | 1.9 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
-- WeA Lite: tanda "Deleted" memakai cara baru sejak 1.8 dan masih perlu dicoba di perangkat.
+- WeA Lite: tanda "Deleted" memakai cara baru sejak 1.9 dan masih perlu dicoba di perangkat.
 
 ## Fitur WeA Lite
 
