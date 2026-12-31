@@ -10,12 +10,13 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 
 | Tweak | Versi | Aplikasi | Versi aplikasi | iOS / iPadOS | Perangkat |
 |---|---|---|---|---|---|
-| **WeA Lite By eskaseptian** | 1.9 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **WeA Lite By eskaseptian** | 1.10 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **NotifTint** | 1.0 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: belum dicoba (baru di Simulator iOS 27.3)<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
-- WeA Lite: tanda "Deleted" memakai cara baru sejak 1.9 dan masih perlu dicoba di perangkat.
+- WeA Lite: tanda "Deleted" memakai cara baru sejak 1.10 dan masih perlu dicoba di perangkat.
 
 ## Fitur WeA Lite
 
@@ -36,9 +37,13 @@ Pesan yang dihapus hanya tersimpan kalau dihapus selagi tweak aktif.
 | Privasi | Blokir telemetri (Google Analytics, Firebase, Scorecard Research, dan lainnya) |
 | Lainnya | Tanpa permintaan rating, pesan saat Spotify dibuka |
 
-Setiap fitur kedua tweak bisa dinyalakan atau dimatikan di pengaturannya.
+## Fitur NotifTint
 
-## Cara pakai
+Setiap notifikasi diberi warna dominan ikon aplikasinya, di layar kunci, Notification Center, dan banner. Kekuatan warnanya bisa diatur. NotifTint berjalan di SpringBoard, jadi dinyalakan dari tab **Tweaks**, bukan **Apps**.
+
+Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
+
+## Cara pakai tweak aplikasi
 
 1. Buka aplikasinya (WhatsApp atau Spotify) dan tunggu sampai tampil normal.
 2. Di jinsb, tekan **Inject** untuk aplikasi itu, lalu langsung kembali ke aplikasinya.
