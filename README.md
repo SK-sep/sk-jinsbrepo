@@ -12,7 +12,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 |---|---|---|---|---|---|
 | **WeA Lite By eskaseptian** | 1.10 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
-| **NotifTint** | 1.0 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: belum dicoba (baru di Simulator iOS 27.3)<br>iPhone: belum dicoba |
+| **NotifTint** | 1.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -39,7 +39,7 @@ Pesan yang dihapus hanya tersimpan kalau dihapus selagi tweak aktif.
 
 ## Fitur NotifTint
 
-Setiap notifikasi diberi warna dominan ikon aplikasinya, di layar kunci, Notification Center, dan banner. Kekuatan warnanya bisa diatur. NotifTint berjalan di SpringBoard, jadi dinyalakan dari tab **Tweaks**, bukan **Apps**.
+Setiap notifikasi diberi warna paling mencolok dari ikon aplikasinya (juga saat ikon memakai mode gelap), di layar kunci, Notification Center, dan banner. Kekuatan warnanya bisa diatur. NotifTint berjalan di SpringBoard, jadi dinyalakan dari tab **Tweaks**, bukan **Apps**.
 
 Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
 
