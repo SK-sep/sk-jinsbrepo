@@ -1,0 +1,61 @@
+# sk-jinsbrepo
+
+Sumber tweak untuk [jinsb](https://github.com/34306/jinsb). Di jinsb, buka tab **Sources** lalu tambahkan alamat ini:
+
+```
+https://sk-sep.github.io/sk-jinsbrepo/stable.json
+```
+
+## Daftar tweak
+
+| Tweak | Versi | Aplikasi | Versi aplikasi | iOS / iPadOS | Perangkat |
+|---|---|---|---|---|---|
+| **WeA Lite By eskaseptian** | 1.8 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **Spotipi** | 1.7 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+
+- Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
+- Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
+- WeA Lite: tanda "Deleted" memakai cara baru sejak 1.8 dan masih perlu dicoba di perangkat.
+
+## Fitur WeA Lite
+
+| Kelompok | Fitur |
+|---|---|
+| Privasi | Sembunyikan online dan mengetik, tanpa centang biru, tanpa tanda voice note diputar, lihat status tanpa terlihat |
+| Pesan | Simpan pesan yang dihapus dan beri tanda "Deleted", tampilkan detik di jam pesan |
+| Tampilan | Blur pesan terakhir di daftar chat, tanpa tombol Meta AI, tanpa emoji besar, tanpa foto di atas chat |
+| Lainnya | Voice note berikutnya tidak otomatis diputar, tanpa suara di aplikasi, tidak berputar ke landscape |
+
+Pesan yang dihapus hanya tersimpan kalau dihapus selagi tweak aktif.
+
+## Fitur Spotipi
+
+| Kelompok | Fitur |
+|---|---|
+| Podcast | Lewati bagian sponsor otomatis (SponsorBlock). Bisa juga promosi diri, ajakan follow, intro, penutup, cuplikan, sapaan, dan obrolan melantur |
+| Privasi | Blokir telemetri (Google Analytics, Firebase, Scorecard Research, dan lainnya) |
+| Lainnya | Tanpa permintaan rating, pesan saat Spotify dibuka |
+
+Setiap fitur kedua tweak bisa dinyalakan atau dimatikan di pengaturannya.
+
+## Cara pakai
+
+1. Buka aplikasinya (WhatsApp atau Spotify) dan tunggu sampai tampil normal.
+2. Di jinsb, tekan **Inject** untuk aplikasi itu, lalu langsung kembali ke aplikasinya.
+3. Ulangi Inject setiap kali aplikasinya ditutup atau perangkat dinyalakan ulang.
+
+Kalau memakai versi lama dengan ID berikut, hapus dulu supaya tidak berjalan dua kali:
+
+| Tweak | ID lama | ID sekarang |
+|---|---|---|
+| WeA Lite | `com.34306.whatsapplite` | `my.id.eskaseptian.wealite` |
+| Spotipi | `com.34306.spotipi` | `my.id.eskaseptian.spotipi` |
+
+## Kredit
+
+jinsb oleh [34306](https://github.com/34306).
+
+- **WeA Lite:** fitur-fiturnya mengikuti Watusi 3 oleh Fouad Raheb.
+- **Spotipi:** mengikuti [EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated) dan berlisensi GPL-3.0 (`LICENSE-Spotipi.txt`). Data bagian podcast dari [SponsorBlock](https://sponsor.ajay.app).
+
+Tidak berafiliasi dengan WhatsApp, Meta, atau Spotify.
