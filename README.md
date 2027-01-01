@@ -15,7 +15,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **NotifTint** | 1.2.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Axon Reborn Lite** | 1.3.2 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
-| **IG-Downloader** | 1.0 | Instagram | 460.0.0 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
+| **IG-Downloader** | 1.1 | Instagram | 460.0.0 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -69,6 +69,7 @@ Tombol unduh di Instagram: di bawah postingan (beranda dan profil), di Reels dan
 - Postingan berisi beberapa foto atau video: tekan untuk menyimpan yang sedang tampil, tahan untuk menyimpan semuanya.
 - Saat pertama kali menyimpan, iOS meminta izin menambah foto. Pilih **Allow**.
 - Tombol di tiap tempat dan pesan saat Instagram dibuka bisa dimatikan.
+- Sejak 1.1: Instagram tidak lagi kosong saat dibuka lagi setelah kartunya di-swipe di app switcher. jinsb menahan aplikasinya tetap berjalan, dan tweak ini membangun layarnya kembali.
 - Butuh jinsb 2.6.0 atau lebih baru.
 
 Simpan hanya konten milik sendiri atau yang Anda punya izinnya.
