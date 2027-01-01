@@ -10,7 +10,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 
 | Tweak | Versi | Aplikasi | Versi aplikasi | iOS / iPadOS | Perangkat |
 |---|---|---|---|---|---|
-| **WeA Lite By eskaseptian** | 1.10 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **WeA Lite By eskaseptian** | 1.11 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
 | **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **NotifTint** | 1.2.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
@@ -18,13 +18,14 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
-- WeA Lite: tanda "Deleted" memakai cara baru sejak 1.10 dan masih perlu dicoba di perangkat.
+- WeA Lite: di versi 1.10, tanda "Deleted" tidak muncul untuk pesan baru pada jinsb 2.4.0 ke atas. Diperbaiki di 1.11.
 
 ## Fitur WeA Lite
 
 | Kelompok | Fitur |
 |---|---|
 | Privasi | Sembunyikan online dan mengetik, tanpa centang biru, tanpa tanda voice note diputar, lihat status tanpa terlihat |
+| Status | Tombol unduh di bagian atas status: foto dan video disimpan ke Photos dengan tanggal saat disimpan |
 | Pesan | Simpan pesan yang dihapus dan beri tanda "Deleted", tampilkan detik di jam pesan |
 | Tampilan | Blur pesan terakhir di daftar chat, tanpa tombol Meta AI, tanpa emoji besar, tanpa foto di atas chat |
 | Lainnya | Voice note berikutnya tidak otomatis diputar, tanpa suara di aplikasi, tidak berputar ke landscape |
