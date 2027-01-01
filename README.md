@@ -16,7 +16,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Axon Reborn Lite** | 1.3.2 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **IG-Downloader** | 1.1 | Instagram | 460.0.0 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
-| **JosJis Theme** | 1.0 | Sistem (Home Screen) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
+| **JosJis Theme** | 1.1 | Sistem (Home Screen) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -81,10 +81,9 @@ Tema ikon: gradasi cerah dengan simbol putih, untuk 169 aplikasi (bawaan Apple, 
 
 ![Semua ikon JosJis Theme](themes/preview.png)
 
-- Tampil di Home Screen, Dock, dan App Library. Semua ikon ada di dalam tweak, tidak ada yang diunduh.
+- Tampil di Home Screen, Dock, App Library, dan (sejak 1.1) ikon kecil di dalam folder. Semua ikon ada di dalam tweak, tidak ada yang diunduh.
 - Ikon Jam tetap menunjukkan waktu sebenarnya. Ikon Kalender tidak menampilkan tanggal.
 - Ikon aplikasi Apple dan aplikasi lain bisa dimatikan terpisah. Kalau tweak dimatikan, ikon asli langsung kembali.
-- Pratinjau kecil di dalam folder tetap memakai ikon asli.
 - Matikan tweak bawaan **Themes** di jinsb saat memakai tema ini.
 
 Semua ikon digambar ulang untuk tema ini. Nama dan logo aplikasi adalah milik pemiliknya masing-masing; tema ini tidak berafiliasi dengan mereka.
