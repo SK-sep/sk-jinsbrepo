@@ -13,7 +13,8 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **WeA Lite By eskaseptian** | 1.10 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **NotifTint** | 1.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
-| **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: belum dicoba<br>iPhone: belum dicoba |
+| **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **Axon Reborn Lite** | 1.0 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: belum dicoba (baru di Simulator)<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -48,6 +49,14 @@ Tombol Wi-Fi dan Bluetooth di Control Center benar-benar mematikan Wi-Fi dan Blu
 
 Kalau Bluetooth mati, keyboard, mouse, Apple Pencil, dan headphone Bluetooth ikut terputus. AirDrop butuh Wi-Fi dan Bluetooth.
 
+## Fitur Axon Reborn Lite
+
+Notifikasi dikelompokkan per aplikasi. Di atas notifikasi ada baris ikon aplikasi dengan jumlahnya; tekan satu ikon untuk melihat notifikasi aplikasi itu saja, tekan lagi untuk menutupnya. Berlaku di layar kunci dan Notification Center, dan dinyalakan dari tab **Tweaks**.
+
+- Notifikasi baru otomatis membuka aplikasinya. Alarm dan timer selalu tampil.
+- Ukuran ikon, jumlah notifikasi, dan ikon redup bisa diatur.
+- Tidak ada notifikasi yang dihapus. Matikan tweak ini **sebelum** menutup jinsb. Kalau tidak, notifikasi aplikasi lain tetap tersembunyi sampai tweak berjalan lagi atau respring.
+
 Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
 
 ## Cara pakai tweak aplikasi
@@ -70,5 +79,6 @@ jinsb oleh [34306](https://github.com/34306).
 - **WeA Lite:** fitur-fiturnya mengikuti Watusi 3 oleh Fouad Raheb.
 - **Spotipi:** mengikuti [EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated) dan berlisensi GPL-3.0 (`LICENSE-Spotipi.txt`). Data bagian podcast dari [SponsorBlock](https://sponsor.ajay.app).
 - **RealCeCe Lite:** mengikuti ide [RealCC](https://github.com/jakeajames/RealCC) oleh Jake James, ditulis ulang untuk jinsb.
+- **Axon Reborn Lite:** mengikuti ide Axon oleh Nepeta, ditulis dari awal untuk jinsb.
 
 Tidak berafiliasi dengan WhatsApp, Meta, atau Spotify.
