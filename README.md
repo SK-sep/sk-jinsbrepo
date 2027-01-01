@@ -12,11 +12,11 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 |---|---|---|---|---|---|
 | **WeA Lite By eskaseptian** | 1.10 | WhatsApp | 26.49.75 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
-| **NotifTint** | 1.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
+| **NotifTint** | 1.2 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
-| **Axon Reborn Lite** | 1.3.1 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
+| **Axon Reborn Lite** | 1.3.2 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 
-- Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
+- Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
 - WeA Lite: tanda "Deleted" memakai cara baru sejak 1.10 dan masih perlu dicoba di perangkat.
 
@@ -41,7 +41,7 @@ Pesan yang dihapus hanya tersimpan kalau dihapus selagi tweak aktif.
 
 ## Fitur NotifTint
 
-Setiap notifikasi diberi warna paling mencolok dari ikon aplikasinya (juga saat ikon memakai mode gelap), di layar kunci, Notification Center, dan banner. Kekuatan warnanya bisa diatur. NotifTint berjalan di SpringBoard, jadi dinyalakan dari tab **Tweaks**, bukan **Apps**.
+Setiap notifikasi diberi warna paling mencolok dari ikon aplikasinya (juga saat ikon memakai mode gelap), di layar kunci, Notification Center, dan banner. Kekuatan warnanya bisa diatur. NotifTint berjalan di SpringBoard, jadi dinyalakan dari tab **Tweaks**, bukan **Apps**. Mulai jinsb 2.4.0, NotifTint tetap berjalan setelah jinsb ditutup, sampai respring.
 
 ## Fitur RealCeCe Lite
 
@@ -55,7 +55,8 @@ Notifikasi dikelompokkan per aplikasi. Di atas notifikasi ada baris ikon aplikas
 
 - Notifikasi baru otomatis membuka aplikasinya. Alarm dan timer selalu tampil.
 - Ukuran ikon, jumlah notifikasi, dan ikon redup bisa diatur.
-- Tidak ada notifikasi yang dihapus. Matikan tweak ini **sebelum** menutup jinsb. Kalau tidak, notifikasi aplikasi lain tetap tersembunyi sampai tweak berjalan lagi atau respring.
+- Tidak ada notifikasi yang dihapus.
+- Mulai jinsb 2.4.0, tweak ini tetap berjalan setelah jinsb ditutup, sampai respring. Di versi jinsb yang lebih lama, matikan tweak ini **sebelum** menutup jinsb. Kalau tidak, notifikasi aplikasi lain tetap tersembunyi sampai tweak berjalan lagi atau respring.
 
 Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
 
