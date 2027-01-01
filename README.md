@@ -15,6 +15,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **NotifTint** | 1.2.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **Axon Reborn Lite** | 1.3.2 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
+| **IG-Downloader** | 1.0 | Instagram | 460.0.0 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -59,11 +60,24 @@ Notifikasi dikelompokkan per aplikasi. Di atas notifikasi ada baris ikon aplikas
 - Tidak ada notifikasi yang dihapus.
 - Mulai jinsb 2.4.0, tweak ini tetap berjalan setelah jinsb ditutup, sampai respring. Di versi jinsb yang lebih lama, matikan tweak ini **sebelum** menutup jinsb. Kalau tidak, notifikasi aplikasi lain tetap tersembunyi sampai tweak berjalan lagi atau respring.
 
+## Fitur IG-Downloader
+
+Tombol unduh di Instagram: di bawah postingan (beranda dan profil), di Reels dan hasil pencarian, dan di story. Foto dan video masuk ke Photos dengan waktu saat disimpan.
+
+- **Resolusi tertinggi yang dimiliki Instagram.** Untuk banyak video, tautan biasa hanya 720p, sedangkan versi 1080p terpisah antara gambar dan suara. Tweak ini mengambil keduanya lalu menggabungkannya.
+- Versi 1080p itu sering memakai format yang ditolak Photos (AV1 atau VP9), jadi diubah ke HEVC dengan resolusi yang sama. Itu butuh beberapa detik.
+- Postingan berisi beberapa foto atau video: tekan untuk menyimpan yang sedang tampil, tahan untuk menyimpan semuanya.
+- Saat pertama kali menyimpan, iOS meminta izin menambah foto. Pilih **Allow**.
+- Tombol di tiap tempat dan pesan saat Instagram dibuka bisa dimatikan.
+- Butuh jinsb 2.6.0 atau lebih baru.
+
+Simpan hanya konten milik sendiri atau yang Anda punya izinnya.
+
 Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
 
 ## Cara pakai tweak aplikasi
 
-1. Buka aplikasinya (WhatsApp atau Spotify) dan tunggu sampai tampil normal.
+1. Buka aplikasinya (WhatsApp, Spotify, atau Instagram) dan tunggu sampai tampil normal.
 2. Di jinsb, tekan **Inject** untuk aplikasi itu, lalu langsung kembali ke aplikasinya.
 3. Ulangi Inject setiap kali aplikasinya ditutup atau perangkat dinyalakan ulang.
 
@@ -82,5 +96,6 @@ jinsb oleh [34306](https://github.com/34306).
 - **Spotipi:** mengikuti [EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated) dan berlisensi GPL-3.0 (`LICENSE-Spotipi.txt`). Data bagian podcast dari [SponsorBlock](https://sponsor.ajay.app).
 - **RealCeCe Lite:** mengikuti ide [RealCC](https://github.com/jakeajames/RealCC) oleh Jake James, ditulis ulang untuk jinsb.
 - **Axon Reborn Lite:** mengikuti ide Axon oleh Nepeta, ditulis dari awal untuk jinsb.
+- **IG-Downloader:** ditulis dari awal untuk jinsb; beberapa nama kelas Instagram dari [SCInsta](https://github.com/SoCuul/SCInsta) (GPL-3.0).
 
 Tidak berafiliasi dengan WhatsApp, Meta, atau Spotify.
