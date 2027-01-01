@@ -17,6 +17,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **Axon Reborn Lite** | 1.3.3 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **IG-Downloader** | 1.1 | Instagram | 460.0.0 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
 | **JosJis Theme** | 1.2.2 | Sistem (Home Screen) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
+| **SKyislandGlow** | 1.2 | Sistem (layar mati) | - | 27.0 - 27.2.1 | iPad: tidak didukung (tanpa Dynamic Island)<br>iPhone: sudah dicoba (14 Pro Max, 27.0.1) |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -89,6 +90,17 @@ Tema ikon: gradasi cerah dengan simbol putih, untuk 169 aplikasi (bawaan Apple, 
 - Matikan tweak bawaan **Themes** di jinsb saat memakai tema ini.
 
 Semua ikon digambar ulang untuk tema ini. Nama dan logo aplikasi adalah milik pemiliknya masing-masing; tema ini tidak berafiliasi dengan mereka.
+
+## Fitur SKyislandGlow
+
+Saat layar mati dan ada notifikasi baru, sekeliling Dynamic Island menyala sesuai warna ikon aplikasinya, lengkap dengan ikonnya. Bagian layar lainnya tetap hitam. Perlu iPhone dengan Dynamic Island dan jinsb 2.6.0.
+
+- Tujuh efek: Glow, Running light, Ripple, Screen edge, Rainbow, Blink, dan Steady.
+- Lama menyala bisa diatur dari 3 sampai 60 detik. Setelah itu layar mati lagi.
+- Hanya untuk notifikasi yang masuk saat layar mati. Notifikasi yang tidak menyalakan layar (dibisukan atau tertahan Focus) tidak memicunya.
+- Sentuh layar untuk melihat layar kunci. Latar hitam dan ikon aplikasi bisa dimatikan di pengaturan.
+- Ikonnya ikut JosJis Theme kalau tema itu aktif.
+- Telepon, alarm, dan timer dilewati, tetapi kemunculannya saat lampu sedang menyala belum diuji. Bersama Always On Display juga belum diuji.
 
 Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
 
