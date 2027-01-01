@@ -14,7 +14,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **Spotipi** | 1.8 | Spotify | 9.2.10 | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **NotifTint** | 1.1 | Sistem (SpringBoard) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
 | **RealCeCe Lite** | 1.0 | Sistem (Control Center) | - | 27.0 - 27.2.1 | iPad: sudah dicoba<br>iPhone: belum dicoba |
-| **Axon Reborn Lite** | 1.2 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (versi 1.1)<br>iPhone: sudah dicoba (versi 1.1) |
+| **Axon Reborn Lite** | 1.3 | Sistem (layar kunci) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1.
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
