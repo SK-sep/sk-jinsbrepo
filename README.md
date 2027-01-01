@@ -18,6 +18,7 @@ https://sk-sep.github.io/sk-jinsbrepo/stable.json
 | **IG-Downloader** | 1.1 | Instagram | 460.0.0 | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: belum dicoba |
 | **JosJis Theme** | 1.2.2 | Sistem (Home Screen) | - | 27.0 - 27.2.1 | iPad: sudah dicoba (27.0.1)<br>iPhone: sudah dicoba (27.0.1) |
 | **SKyislandGlow** | 1.2 | Sistem (layar mati) | - | 27.0 - 27.2.1 | iPad: tidak didukung (tanpa Dynamic Island)<br>iPhone: sudah dicoba (14 Pro Max, 27.0.1) |
+| **SKFolderPlus** | 1.0 | Sistem (Home Screen) | - | 27.0 - 27.2.1 | iPad: tidak didukung<br>iPhone: sudah dicoba (14 Pro Max, 27.0.1) |
 
 - Rentang iOS mengikuti jinsb. Yang sudah dicoba: iPad Air 11 inci (M3), iPadOS 27.0.1, serta iPhone 14 Pro Max, iOS 27.0.1 (hanya tweak yang ditandai di tabel).
 - Versi aplikasi lain mungkin jalan, tetapi belum dicoba.
@@ -101,6 +102,18 @@ Saat layar mati dan ada notifikasi baru, sekeliling Dynamic Island menyala sesua
 - Sentuh layar untuk melihat layar kunci. Latar hitam dan ikon aplikasi bisa dimatikan di pengaturan.
 - Ikonnya ikut JosJis Theme kalau tema itu aktif.
 - Telepon, alarm, dan timer dilewati, tetapi kemunculannya saat lampu sedang menyala belum diuji. Bersama Always On Display juga belum diuji.
+
+## Fitur SKFolderPlus
+
+Folder di Home Screen dibuka lebih besar, memuat lebih banyak ikon per halaman, dan punya warna sendiri-sendiri. Hanya untuk iPhone.
+
+- Tiga ukuran saat folder dibuka: Standard, Large, dan Full screen (satu layar penuh, sampai ke tepi).
+- Empat kisi per halaman: 3 x 3, 4 x 4, 4 x 5, dan 5 x 5. Ikon kecil di folder ikut kisi yang dipilih.
+- Warna tiap folder diambil dari ikon di dalamnya, atau pilih satu warna untuk semua folder. Kepekatannya bisa diatur, dan warnanya bisa dimatikan.
+- Di Full screen, ketuk tempat kosong mana saja untuk menutup folder.
+- Kalau kisi dikecilkan, ikon yang tidak muat pindah ke halaman berikutnya dengan urutan yang sama. Folder yang akan butuh lebih dari 15 halaman dibiarkan apa adanya.
+- Folder di App Library tidak ikut berubah.
+- Belum diuji: folder sungguhan dengan lebih dari satu halaman, menggeser aplikasi keluar dari folder di Full screen, mode terang, dan setelah respring.
 
 Setiap fitur tweak bisa dinyalakan atau dimatikan di pengaturannya.
 
